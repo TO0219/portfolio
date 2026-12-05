@@ -234,7 +234,7 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
     </div>
     <div class="work-body">
       <div class="work-header">
-        <div><h3 class="work-title">DirectX12 リアルタイム3Dレンダリングエンジン（制作中）</h3></div>
+        <div><h3 class="work-title">DirectX12 自作ゲームエンジン・シーンエディター（開発中）</h3></div>
         <div class="work-number">WORK 03</div>
       </div>
       <div class="work-meta">
@@ -243,30 +243,33 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
         <div class="work-meta-item"><span>エンジン</span> DirectX 12</div>
       </div>
       <p class="work-desc">
-        DirectX12とC++を使用し、リアルタイム3Dレンダリングエンジンを開発しています。
-        コマンドリストやディスクリプタヒープなどの低レイヤーAPIを扱い、G-Bufferを利用したDeferred Renderingを構築。
-        さらに、ImGuiベースのシーンエディターを実装し、3Dオブジェクトの配置・選択・編集や描画結果の確認を行えるようにしました。
-        水面の波表現やシャドウマッピング、ポストエフェクトの調整にも取り組んでいます。
-      </p>
-      <div class="highlights">
+        DirectX12とC++14を用いて、Unityのようにシーンを編集し、そのままゲームを実行できる自作ゲームエンジンを開発しています。
+        コマンドリストやディスクリプタヒープなどの低レイヤー制御から、G-BufferによるDeferred Rendering、HLSLシェーダーまで構築。
+        ImGui製エディターにはHierarchy・Inspector・Scene View・Game Viewを備え、オブジェクトの編集、Prefab、物理演算、アニメーション、C++スクリプト管理に対応しています。
+        ゲームのスタンドアロン出力まで含め、描画技術だけでなく制作ワークフロー全体を設計・実装している点が特徴です。
+      </p>     <div class="highlights">
         <div class="highlights-title">技術ハイライト</div>
         <ul class="highlight-list">
-          <li class="highlight-item">G-BufferによるDeferred Renderingと、Color・Normal・Position・Materialなどの描画バッファ可視化</li>
-          <li class="highlight-item">ImGuiを用いた3Dシーンエディター：プリミティブ・OBJモデルの配置、階層表示、選択・複製・削除</li>
-          <li class="highlight-item">移動・回転・スケール操作ギズモと、マテリアルパラメータのリアルタイム編集</li>
-          <li class="highlight-item">水面の波の高さ・速度・波長などを調整できる描画システム</li>
-          <li class="highlight-item">シャドウマッピングとPCF、Exposure・Bloom・Vignette・FXAAなどの描画調整</li>
-          <li class="highlight-item">DirectX12のリソース管理と描画パイプラインをC++・HLSLで構築</li>
+          <li class="highlight-item">DirectX12の描画パイプラインをC++14・HLSLで構築。G-BufferによるDeferred Renderingと各種描画バッファの可視化</li>
+          <li class="highlight-item">ImGui製エディター：Hierarchy・Inspector・Scene/Game View、3軸ギズモ、複数選択、Undo/Redo、Play/Stop</li>
+          <li class="highlight-item">GameObject／Componentベースのシーン管理、親子階層、Transform編集、シーン保存・読込</li>
+          <li class="highlight-item">Prefabの作成・ネスト・インスタンス更新、Override管理、Apply／Revert／Unpack</li>
+          <li class="highlight-item">OBJ・glTF／GLBモデル読込、GPUスキニング、スケルタルアニメーションの再生・編集</li>
+          <li class="highlight-item">Terrain編集、Water／Treeツール、Rigidbody・Collider、Navigation Gridによるゲーム制作機能</li>
+          <li class="highlight-item">シャドウマッピング・PCF、Bloom・FXAA・Vignetteなどのポストエフェクトと描画調整</li>
+          <li class="highlight-item">C++スクリプトの.h／.cpp生成・削除、Visual Studio連携、ビルド設定付きスタンドアロン出力</li>
         </ul>
       </div>
       <div class="tech-stack">
-        <span class="tech-badge">C++</span>
+        <span class="tech-badge">C++14</span>
         <span class="tech-badge">DirectX 12</span>
         <span class="tech-badge">HLSL</span>
         <span class="tech-badge">Deferred Rendering</span>
-        <span class="tech-badge">G-Buffer</span>
         <span class="tech-badge">ImGui</span>
         <span class="tech-badge">Scene Editor</span>
+        <span class="tech-badge">Prefab</span>
+        <span class="tech-badge">GPU Skinning</span>
+        <span class="tech-badge">Physics</span>
       </div>
     </div>
   </div>
