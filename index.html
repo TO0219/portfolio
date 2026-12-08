@@ -287,6 +287,23 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
           <li class="highlight-item">C++スクリプトの.h／.cpp生成・削除、Visual Studio連携、ビルド設定付きスタンドアロン出力</li>
         </ul>
       </div>
+      <section class="highlights" aria-labelledby="dx-code-title">
+        <h4 class="highlights-title" id="dx-code-title">実装コードで見る技術的な工夫</h4>
+        <div class="dx-gallery">
+          <figure>
+            <a href="DirectX12-Code-GPU.png"><img src="DirectX12-Code-GPU.png" width="1536" height="920" loading="lazy" alt="GPU が参照中のサムネイルを退避し、フェンス完了後に解放する C++ コード"></a>
+            <figcaption>GPUリソース管理｜フェンス完了までテクスチャを保持。<a href="https://github.com/TO0219/directX12engine/blob/528b60043bb70a02b473482e4de322f1cbed336a/Editor.cpp#L1369-L1390">ソース</a></figcaption>
+          </figure>
+          <figure>
+            <a href="DirectX12-Code-Skinning.png"><img src="DirectX12-Code-Skinning.png" width="1536" height="920" loading="lazy" alt="回転を球面線形補間し、親子の変換と逆バインド行列から骨行列を計算する C++ コード"></a>
+            <figcaption>骨格アニメーション｜姿勢の補間からスキニング用の行列を生成。<a href="https://github.com/TO0219/directX12engine/blob/528b60043bb70a02b473482e4de322f1cbed336a/Engine/GltfMesh.cpp#L549-L573">ソース</a></figcaption>
+          </figure>
+          <figure>
+            <a href="DirectX12-Code-Prefab.png"><img src="DirectX12-Code-Prefab.png" width="1536" height="920" loading="lazy" alt="旧Prefabの値、インスタンスの値、新Prefabの値を比較し、競合を検出する C++ コード"></a>
+            <figcaption>Prefab更新｜3つの状態を比較してインスタンス側の編集を保持。<a href="https://github.com/TO0219/directX12engine/blob/528b60043bb70a02b473482e4de322f1cbed336a/Engine/SceneSerialization.cpp#L1835-L1850">ソース</a></figcaption>
+          </figure>
+        </div>
+      </section>
       <div class="tech-stack">
         <span class="tech-badge">C++14</span>
         <span class="tech-badge">DirectX 12</span>
