@@ -48,6 +48,7 @@ section{padding:6rem 3rem;max-width:1100px;margin:0 auto;}
 .work-media img{width:100%;height:100%;object-fit:contain;background:#05050d;}
 .dx-gallery{display:grid;gap:12px;padding:12px;background:#05050d;}
 .dx-gallery figure{margin:0;min-width:0;}
+.dx-gallery .dx-rendering-hero{grid-column:1/-1;}
 .dx-gallery img{display:block;width:100%;height:auto;}
 .dx-gallery figcaption{padding:8px 4px;color:var(--text-sub);font-size:.8rem;}
 @media(min-width:760px){.dx-gallery{grid-template-columns:1fr 1fr;}}
@@ -235,6 +236,18 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
   <!-- ③ DirectX12 -->
   <div class="work-section fade-in">
     <div class="dx-gallery">
+      <figure class="dx-rendering-hero">
+        <a href="DirectX12-Rendering.jpg"><img src="DirectX12-Rendering.jpg" width="1536" height="816" loading="lazy" alt="シェーダーで描画した雲と、光が反射する波のリアルタイムレンダリング"></a>
+        <figcaption>リアルタイムレンダリング｜プロシージャルスカイと水面を同じシーンで描画</figcaption>
+      </figure>
+      <figure>
+        <a href="DirectX12-Sky.jpg"><img src="DirectX12-Sky.jpg" width="1536" height="816" loading="lazy" alt="空の色や雲の密度と流れる速さを調整できるProcedural Skyパネル"></a>
+        <figcaption>Sky｜空の色と雲の密度・移動を調整できるプレビュー</figcaption>
+      </figure>
+      <figure>
+        <a href="DirectX12-Water.jpg"><img src="DirectX12-Water.jpg" width="1536" height="816" loading="lazy" alt="環境背景の色を反射する水面と波のハイライト"></a>
+        <figcaption>Water｜波の変形と環境反射、光のハイライト</figcaption>
+      </figure>
       <figure>
         <a href="DirectX12-Editor.jpg"><img src="DirectX12-Editor.jpg" width="1536" height="816" loading="lazy" alt="日本語シーンエディター。中央に選択したプレイヤーと3軸ギズモ、右にインスペクター、下にモデルのサムネイル"></a>
         <figcaption>シーン編集画面｜3軸ギズモ、モデルの割り当て、アセットプレビュー</figcaption>
@@ -257,6 +270,7 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
       <p class="work-desc">
         C++14・DirectX 12・HLSLで、3Dシーンの編集からゲームの実行まで行えるエンジンを個人開発しています。
         描画基盤にはG-Bufferを使った遅延レンダリングを実装し、法線・ワールド座標などの中間バッファをエディター上で確認できるようにしました。
+        HLSLで空と雲を生成するプロシージャルスカイと、波や環境反射を描く水面シェーダーを実装しました。雲の密度や波の高さをエディターから調整し、結果をその場で確認できます。
         日本語の編集画面にはモデルの実物サムネイルとInspectorを備え、プレイヤーモデルや材質を変更して、その場で動作を確認できます。
         シーンでの編集はUndo／Redoと保存に対応し、編集時と実行時のシーンを分けて管理しています。
       </p>
