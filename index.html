@@ -46,6 +46,11 @@ section{padding:6rem 3rem;max-width:1100px;margin:0 auto;}
 .work-media{width:100%;aspect-ratio:3/2;background:#05050d;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;}
 .work-media video{width:100%;height:100%;object-fit:cover;}
 .work-media img{width:100%;height:100%;object-fit:contain;background:#05050d;}
+.dx-gallery{display:grid;gap:12px;padding:12px;background:#05050d;}
+.dx-gallery figure{margin:0;min-width:0;}
+.dx-gallery img{display:block;width:100%;height:auto;}
+.dx-gallery figcaption{padding:8px 4px;color:var(--text-sub);font-size:.8rem;}
+@media(min-width:760px){.dx-gallery{grid-template-columns:1fr 1fr;}}
 .work-video{width:100%;aspect-ratio:16/9;background:#05050d;overflow:hidden;}
 .work-video video{width:100%;height:100%;object-fit:cover;display:block;}
 .video-label{display:flex;align-items:center;gap:0.6rem;padding:0.6rem 1.2rem;background:#05050d;border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.18em;color:var(--text-sub);text-transform:uppercase;}
@@ -229,8 +234,15 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
 
   <!-- ③ DirectX12 -->
   <div class="work-section fade-in">
-    <div class="work-media">
-      <img src="DX12.png" alt="DirectX12 自作ゲームエンジン・シーンエディター">
+    <div class="dx-gallery">
+      <figure>
+        <a href="DirectX12-Editor.jpg"><img src="DirectX12-Editor.jpg" width="1536" height="816" loading="lazy" alt="日本語シーンエディター。中央に選択したプレイヤーと3軸ギズモ、右にインスペクター、下にモデルのサムネイル"></a>
+        <figcaption>シーン編集画面｜3軸ギズモ、モデルの割り当て、アセットプレビュー</figcaption>
+      </figure>
+      <figure>
+        <a href="DirectX12-Play.jpg"><img src="DirectX12-Play.jpg" width="1536" height="816" loading="lazy" alt="Game View で三人称プレイヤーを実行している画面"></a>
+        <figcaption>実行画面｜エディター内で三人称プレイヤーの動作を確認</figcaption>
+      </figure>
     </div>
     <div class="work-body">
       <div class="work-header">
@@ -243,19 +255,19 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
         <div class="work-meta-item"><span>エンジン</span> DirectX 12</div>
       </div>
       <p class="work-desc">
-        DirectX12とC++14を用いて、Unityのようにシーンを編集し、そのままゲームを実行できる自作ゲームエンジンを開発しています。
-        コマンドリストやディスクリプタヒープなどの低レイヤー制御から、G-BufferによるDeferred Rendering、HLSLシェーダーまで構築。
-        ImGui製エディターにはHierarchy・Inspector・Scene View・Game Viewを備え、オブジェクトの編集、Prefab、物理演算、アニメーション、C++スクリプト管理に対応しています。
-        ゲームのスタンドアロン出力まで含め、描画技術だけでなく制作ワークフロー全体を設計・実装している点が特徴です。
+        C++14・DirectX 12・HLSLで、3Dシーンの編集からゲームの実行まで行えるエンジンを個人開発しています。
+        描画基盤にはG-Bufferを使った遅延レンダリングを実装し、法線・ワールド座標などの中間バッファをエディター上で確認できるようにしました。
+        日本語の編集画面にはモデルの実物サムネイルとInspectorを備え、プレイヤーモデルや材質を変更して、その場で動作を確認できます。
+        シーンでの編集はUndo／Redoと保存に対応し、編集時と実行時のシーンを分けて管理しています。
       </p>
       <div class="highlights">
         <div class="highlights-title">技術ハイライト</div>
         <ul class="highlight-list">
           <li class="highlight-item">DirectX12の描画パイプラインをC++14・HLSLで構築。G-BufferによるDeferred Renderingと各種描画バッファの可視化</li>
-          <li class="highlight-item">ImGui製エディター：Hierarchy・Inspector・Scene/Game View、3軸ギズモ、複数選択、Undo/Redo、Play/Stop</li>
+          <li class="highlight-item">Dear ImGuiで階層・Inspector・Scene／Game Viewを実装。3軸ギズモ、実物サムネイル、モデル割り当てを統合</li>
           <li class="highlight-item">GameObject／Componentベースのシーン管理、親子階層、Transform編集、シーン保存・読込</li>
           <li class="highlight-item">Prefabの作成・ネスト・インスタンス更新、Override管理、Apply／Revert／Unpack</li>
-          <li class="highlight-item">OBJ・glTF／GLBモデル読込、GPUスキニング、スケルタルアニメーションの再生・編集</li>
+          <li class="highlight-item">OBJ・glTF／GLB読み込みとGPUスキニング。移動状態に応じて待機・歩行・走行を切り替え、停止時と走行時で異なるジャンプを再生</li>
           <li class="highlight-item">Terrain編集、Water／Treeツール、Rigidbody・Collider、Navigation Gridによるゲーム制作機能</li>
           <li class="highlight-item">シャドウマッピング・PCF、Bloom・FXAA・Vignetteなどのポストエフェクトと描画調整</li>
           <li class="highlight-item">C++スクリプトの.h／.cpp生成・削除、Visual Studio連携、ビルド設定付きスタンドアロン出力</li>
