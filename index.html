@@ -241,7 +241,7 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
     <div class="dx-gallery">
       <figure class="dx-rendering-hero">
         <a href="DirectX12-Portfolio-Sheet.png"><img src="DirectX12-Portfolio-Sheet.png" width="2400" height="1500" loading="lazy" alt="DirectX 12 自作ゲームエンジンの紹介シート。概要と主な機能、シーン編集の実機画面、GPUリソース管理と骨格アニメーションのコード、空と水面の描画結果を一枚に掲載"></a>
-        <figcaption>DirectX 12 作品紹介｜クリックで原寸表示 · <a href="DirectX12-Rendering.jpg">空と水面の実機画面</a></figcaption>
+        <figcaption>DirectX 12 作品紹介｜クリックで原寸表示</figcaption>
       </figure>
       <figure>
         <a href="DirectX12-Sky.jpg"><img src="DirectX12-Sky.jpg" width="1536" height="816" loading="lazy" alt="空の色や雲の密度と流れる速さを調整できるProcedural Skyパネル"></a>
@@ -250,10 +250,6 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
       <figure>
         <a href="DirectX12-Water.jpg"><img src="DirectX12-Water.jpg" width="1536" height="816" loading="lazy" alt="環境背景の色を反射する水面と波のハイライト"></a>
         <figcaption>Water｜波の変形と環境反射、光のハイライト</figcaption>
-      </figure>
-      <figure>
-        <a href="DirectX12-Editor.jpg"><img src="DirectX12-Editor.jpg" width="1536" height="816" loading="lazy" alt="日本語シーンエディター。中央に選択したプレイヤーと3軸ギズモ、右にインスペクター、下にモデルのサムネイル"></a>
-        <figcaption>シーン編集画面｜3軸ギズモ、モデルの割り当て、アセットプレビュー</figcaption>
       </figure>
       <figure>
         <a href="DirectX12-Play.jpg"><img src="DirectX12-Play.jpg" width="1536" height="816" loading="lazy" alt="Game View で三人称プレイヤーを実行している画面"></a>
@@ -293,14 +289,6 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
       <section class="highlights" aria-labelledby="dx-code-title">
         <h4 class="highlights-title" id="dx-code-title">実装コードで見る技術的な工夫</h4>
         <div class="dx-gallery">
-          <figure>
-            <a href="DirectX12-Code-GPU.png"><img src="DirectX12-Code-GPU.png" width="1536" height="920" loading="lazy" alt="GPU が参照中のサムネイルを退避し、フェンス完了後に解放する C++ コード"></a>
-            <figcaption>GPUリソース管理｜フェンス完了までテクスチャを保持。<a href="https://github.com/TO0219/directX12engine/blob/528b60043bb70a02b473482e4de322f1cbed336a/Editor.cpp#L1369-L1390">ソース</a></figcaption>
-          </figure>
-          <figure>
-            <a href="DirectX12-Code-Skinning.png"><img src="DirectX12-Code-Skinning.png" width="1536" height="920" loading="lazy" alt="回転を球面線形補間し、親子の変換と逆バインド行列から骨行列を計算する C++ コード"></a>
-            <figcaption>骨格アニメーション｜姿勢の補間からスキニング用の行列を生成。<a href="https://github.com/TO0219/directX12engine/blob/528b60043bb70a02b473482e4de322f1cbed336a/Engine/GltfMesh.cpp#L549-L573">ソース</a></figcaption>
-          </figure>
           <figure>
             <a href="DirectX12-Code-Prefab.png"><img src="DirectX12-Code-Prefab.png" width="1536" height="920" loading="lazy" alt="旧Prefabの値、インスタンスの値、新Prefabの値を比較し、競合を検出する C++ コード"></a>
             <figcaption>Prefab更新｜3つの状態を比較してインスタンス側の編集を保持。<a href="https://github.com/TO0219/directX12engine/blob/528b60043bb70a02b473482e4de322f1cbed336a/Engine/SceneSerialization.cpp#L1835-L1850">ソース</a></figcaption>
