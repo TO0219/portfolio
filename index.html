@@ -154,7 +154,7 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
     </div>
     <div class="video-label">
       <span class="video-label-icon">▶</span>
-      <span>ゲームプレイ動画 / PV</span>
+      <span>ゲームプレイ動画 / PV（ソロ版）</span>
     </div>
     <div class="work-video">
       <iframe width="100%" height="100%" src="https://www.youtube.com/embed/n-AnV45z28w" title="結び目の夜 PV" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="display:block;"></iframe>
@@ -178,6 +178,8 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
       <div class="highlights">
         <div class="highlights-title">技術ハイライト</div>
         <ul class="highlight-list">
+          <li class="highlight-item">Blueprintで制作したソロ版をもとに、スタミナ管理や敵の扉破壊判定など、一部のゲームロジックをC++へ移行。演出やUIはBlueprintに残した。</li>
+          <li class="highlight-item">協力プレイ開発版では、生成マップ・鍵の取得・扉の開錠・霊魂石の進捗をホストと参加側で同期。開発環境の2人接続で、鍵の取得からクリアまでの同期を確認した。</li>
           <li class="highlight-item">タイル→ルーム→エリアの階層構造でマップ状態を管理するプロシージャル生成システムを自設計</li>
           <li class="highlight-item">アイテム情報を構造体ベースのデータテーブルで管理し、データとロジックを完全分離</li>
           <li class="highlight-item">GameInstanceを用いたシーン跨ぎのBGM管理システムを実装</li>
@@ -188,6 +190,8 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
       <div class="tech-stack">
         <span class="tech-badge">Unreal Engine 5</span>
         <span class="tech-badge">Blueprint</span>
+        <span class="tech-badge">C++</span>
+        <span class="tech-badge">UEネットワーク同期</span>
         <span class="tech-badge">DataTable</span>
         <span class="tech-badge">GameInstance</span>
         <span class="tech-badge">Procedural Generation</span>
