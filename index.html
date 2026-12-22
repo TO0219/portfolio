@@ -326,43 +326,52 @@ footer{text-align:center;padding:2rem;font-family:var(--font-mono);font-size:0.7
     </div>
   </div>
 
-  <!-- ④ 4年次チーム制作 -->
-  <div class="work-section fade-in">
-    <div class="work-media">
-      <img src="team4.png" alt="4年次チーム制作ゲーム">
+  <!-- ④ 4年次チーム制作 VIBE-RUSH -->
+  <div class="work-section fade-in" id="vibe-rush">
+    <div class="work-media" style="aspect-ratio:16/9;">
+      <video controls preload="metadata" playsinline poster="VIBE-RUSH_Poster.jpg" style="object-fit:contain;">
+        <source src="VIBE-RUSH_Portfolio.mp4" type="video/mp4">
+        お使いのブラウザで動画を再生できません。
+      </video>
     </div>
     <div class="work-body">
       <div class="work-header">
-        <div><h3 class="work-title">4年次チーム制作ゲーム — Unity</h3></div>
+        <div><h3 class="work-title">VIBE-RUSH — 4年次チーム制作</h3></div>
         <div class="work-number">WORK 04</div>
       </div>
       <div class="work-meta">
-        <div class="work-meta-item"><span>制作途中</span></div>
-        <div class="work-meta-item"><span>担当</span> メインプログラム・UIプログラム（主に）</div>
+        <div class="work-meta-item"><span>制作期間</span> 4年次〜現在（未来創造展2027に向け制作中）</div>
+        <div class="work-meta-item"><span>担当</span> トリック判定・設定画面</div>
         <div class="work-meta-item"><span>チーム規模</span> 10人</div>
+        <div class="work-meta-item"><span>エンジン</span> Unity</div>
       </div>
       <p class="work-desc">
-        Unityでのチーム開発を経験。メインプログラムとUI実装を主に担当。
-        開発中にプロジェクト設定の問題・Gitコンフリクト・報連相のすれ違いが重なり
-        チームメンバーと衝突しましたが、お互いの課題を率直に話し合い改善しました。
-        就職前にチームで働くことの本質を体験し、大きな成長につながりました。
+        100年後の宇宙コロニーを舞台に、パルクールやスケートを駆使してハイスコアを目指す3Dアクションゲーム。
+        トリックをつなぐと得点倍率が上がり、コンボに連動してBGMが変化する。
+        プレイヤーの走った軌跡が街に残り、終了後のハイライトで自分だけのルートを振り返ることができる。
       </p>
       <div class="highlights">
-        <div class="highlights-title">技術ハイライト</div>
+        <div class="highlights-title">担当内容</div>
         <ul class="highlight-list">
-          <li class="highlight-item">SceneTransitionManagerによるシーン管理・DontDestroyOnLoadオブジェクトの設計</li>
-          <li class="highlight-item">OptionManagerでFPSキャップ・カメラ感度設定をTPSCameraEntityと連携</li>
-          <li class="highlight-item">タブ式オプションUIをコードベースで実装（OptionTabController）</li>
-          <li class="highlight-item">他メンバーのGameManager.csとのSceneType enum衝突を解決し、設計を調整</li>
-          <li class="highlight-item">Gitコンフリクト・報連相の失敗を経験し、チームとしての改善サイクルを回した</li>
+          <li class="highlight-item">トリックの成立判定・スコア加算に関わるゲーム処理</li>
+          <li class="highlight-item">設定画面の実装（表示・音量・操作などの設定UI）</li>
         </ul>
       </div>
+      <div class="highlights">
+        <div class="highlights-title">チーム制作の技術ハイライト</div>
+        <ul class="highlight-list">
+          <li class="highlight-item">壁走り・壁への張り付き・よじ登り・壁ジャンプなどのプレイヤー挙動</li>
+          <li class="highlight-item">トリックのコンボに応じた得点倍率とダイナミックBGM</li>
+          <li class="highlight-item">アクションポイントでのタイミング入力判定・ハイライトリプレイ</li>
+        </ul>
+      </div>
+      <p class="work-desc">作品紹介動画（字幕付き・約3分36秒） <a href="VIBE-RUSH_Portfolio.mp4" style="color:inherit;text-decoration:underline;">動画を直接開く</a></p>
+      <p class="work-desc"><a href="https://www.hal.ac.jp/tokyo/campuslife/ms/works/game-4_01.html" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">HAL公式作品紹介（HAL408）</a></p>
       <div class="tech-stack">
         <span class="tech-badge">Unity</span>
         <span class="tech-badge">C#</span>
         <span class="tech-badge">Git</span>
-        <span class="tech-badge">Scene Management</span>
-        <span class="tech-badge">UI Toolkit</span>
+        <span class="tech-badge">Team Development</span>
       </div>
     </div>
   </div>
